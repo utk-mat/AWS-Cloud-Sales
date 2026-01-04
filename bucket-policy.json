@@ -1,0 +1,18 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowLambdaToReadSalesData",
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "arn:aws:iam::195275662425:role/sales-analytics-lambda-role"
+      },
+      "Action": [
+        "s3:GetObject",
+        "s3:GetObjectVersion"
+      ],
+      "Resource": "arn:aws:s3:::amazon-s3-demo-for-assignment/Amazon Sale Report(in).csv"
+    }
+  ]
+}
+

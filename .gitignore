@@ -1,0 +1,52 @@
+# Build artifacts
+build/
+*.zip
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Lambda dependencies (installed packages)
+lambda/boto3/
+lambda/botocore/
+lambda/dateutil/
+lambda/jmespath/
+lambda/s3transfer/
+lambda/six.py
+lambda/urllib3/
+lambda/*.dist-info/
+lambda/bin/
+
+# Python virtual environments
+venv/
+env/
+ENV/
+
+# AWS credentials (never commit these!)
+.aws/
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Temporary files
+/tmp/
+*.log
+
+# Data files (too large for git)
+*.csv
+Amazon Sale Report*.csv
+
